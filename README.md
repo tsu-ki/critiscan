@@ -2,6 +2,8 @@
 ![image](https://github.com/user-attachments/assets/1fd4deb6-8236-4ce5-8cdd-89d1cdd9ff9f)
 
 [Link to Website](https://critiscan.onrender.com/)
+
+[Case study by Krishna Kaushal](https://mushisushi.site/projects/critiscan)
 ## *Project Background*
 
 Critiscan emerged as an innovative solution developed for the Flipkart Robotics Challenge Hackathon, addressing critical challenges in product inspection and agricultural quality assessment. Our platform leverages advanced machine learning to provide intelligent, rapid, and accurate analysis of products and produce.
